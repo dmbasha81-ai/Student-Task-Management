@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# Student Task Management System
 
 
@@ -45,4 +46,6 @@ The Student Task Management System is a project designed to help students organi
 \## Author
 
 Student Developer
+=======
+>>>>>>> 1bb8eb8d40d47950169477e869a23b12c3cb93aa
 
